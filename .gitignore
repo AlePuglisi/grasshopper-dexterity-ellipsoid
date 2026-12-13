@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# Figures saved by the examples (--save-dir / opts.save_dir)
+figures/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Claude
+CLAUDE.md

@@ -1,0 +1,7 @@
+# Python port of the BME analysis (see README_NEW.md).
+# Tested with Python 3.12, roboticstoolbox-python 1.5.0, spatialmath-python 1.1.19,
+# numpy 2.5.5, matplotlib 3.11.2.
+roboticstoolbox-python>=1.1
+spatialmath-python>=1.1
+numpy>=1.24
+matplotlib>=3.6
